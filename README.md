@@ -164,3 +164,6 @@ npm run dev
 
 Frontend runs at:  
 `http://127.0.0.1:5173`
+
+Live On:
+`https://arogya-wellness.vercel.app/`
